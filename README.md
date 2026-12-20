@@ -3,7 +3,7 @@
 사용자 문제를 정의하고, AI 기능을 설계하며, 서비스 구현까지 이끄는 AI 서비스 기획자입니다.
 AI 챗봇·에이전트 프로젝트에서 문제 정의, PRD 작성, 프롬프트 설계, 사용자 평가 설계를 맡았습니다.
 
-📂 **Portfolio** · [dlehdk58.github.io/Portfolio](https://dlehdk58.github.io/Portfolio/)
+📂 **Portfolio** · [portfolio.leedoa.com](https://portfolio.leedoa.com/)
 📧 **Email** · yidoa58@gmail.com
 
 <br/>
